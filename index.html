@@ -3,42 +3,74 @@
 <html lang="th">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173f55">
 
   <title>SMART HEALTH</title>
 
   <style>
     * {
-      margin: 0;
-      padding: 0;
       box-sizing: border-box;
     }
 
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: #f2f6f8;
+      color: #173f55;
+      text-align: center;
     }
 
-    iframe {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: none;
+    .loading {
+      max-width: 360px;
+    }
+
+    .loading h2 {
+      margin-bottom: 10px;
+    }
+
+    .loading p {
+      color: #647985;
+      line-height: 1.6;
+    }
+
+    .open-button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 13px 24px;
+      border-radius: 9px;
+      background: #176d78;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
     }
   </style>
 </head>
 
 <body>
 
-  <iframe
-    src="https://script.google.com/macros/s/AKfycbzTruRyefCi0IWWSYx9XZaoI4HAhExOZyx25n9PF_T_-6vfjzZytLmG135pjfXiz6GsJg/exec"
-    allow="clipboard-read; clipboard-write"
-    allowfullscreen>
-  </iframe>
+  <div class="loading">
+    <h2>SMART HEALTH</h2>
+    <p>กำลังเข้าสู่เว็บไซต์ กรุณารอสักครู่...</p>
+
+    <a
+      class="open-button"
+      href="https://script.google.com/macros/s/AKfycbzTruRyefCi0IWWSYx9XZaoI4HAhExOZyx25n9PF_T_-6vfjzZytLmG135pjfXiz6GsJg/exec">
+      กดเพื่อเปิดเว็บไซต์
+    </a>
+  </div>
+
+  <script>
+    const webAppUrl =
+      "https://script.google.com/macros/s/AKfycbzTruRyefCi0IWWSYx9XZaoI4HAhExOZyx25n9PF_T_-6vfjzZytLmG135pjfXiz6GsJg/exec";
+
+    window.location.replace(webAppUrl);
+  </script>
 
 </body>
 </html>
